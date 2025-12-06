@@ -1,0 +1,10 @@
+{
+  "name": "turbo-tappin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "scripts": {
+    "build": "cmake -S . -B build-vs2026 -G \"Visual Studio 18 2026\" -A x64 && cmake --build build-vs2026 --config Release"
+  },
+  "devDependencies": {}
+}
